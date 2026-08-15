@@ -58,7 +58,7 @@ fires the same code path immediately.
 ./gradlew lint
 ```
 
-Requires JDK 17 and the Android SDK (compileSdk 35, minSdk 28 — Android 9 and up).
+Requires JDK 17 and the Android SDK (compileSdk 35, minSdk 29 — Android 10 and up).
 
 Install the APK with `adb install -r app-debug.apk`, or copy it to the phone and open it (allow
 "install unknown apps" for your file manager).

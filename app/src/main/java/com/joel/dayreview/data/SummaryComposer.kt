@@ -12,7 +12,9 @@ import kotlin.math.roundToInt
  */
 object SummaryComposer {
 
-    private val timeFormat: DateTimeFormatter = DateTimeFormatter.ofPattern("h:mm a", Locale.getDefault())
+    // Resolved per call so a locale change at runtime is picked up.
+    private val timeFormat: DateTimeFormatter
+        get() = DateTimeFormatter.ofPattern("h:mm a", Locale.getDefault())
 
     fun compose(day: DaySummary): String {
         val parts = mutableListOf<String>()
